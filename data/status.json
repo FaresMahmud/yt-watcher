@@ -1,42 +1,42 @@
 {
-  "ultima_execucao": "2026-12-22T00:51:11.704747-03:00",
+  "ultima_execucao": "2026-12-23T00:16:09.251659-03:00",
   "falhas_consecutivas_totais": 0,
   "canais": [
     {
       "nome": "Renato P",
       "ok": true,
       "erro": null,
-      "ultimo_sucesso": "2026-12-22T00:51:11.704747-03:00"
+      "ultimo_sucesso": "2026-12-23T00:16:09.251659-03:00"
     },
     {
       "nome": "Perfumorista",
-      "ok": false,
-      "erro": "HTTP Status 503",
-      "ultimo_sucesso": "2026-12-20T22:58:45.692985-03:00"
+      "ok": true,
+      "erro": null,
+      "ultimo_sucesso": "2026-12-23T00:16:09.251659-03:00"
     },
     {
       "nome": "Sate Fragrances",
-      "ok": false,
-      "erro": "HTTP Status 503",
-      "ultimo_sucesso": "2026-12-20T22:58:45.692985-03:00"
+      "ok": true,
+      "erro": null,
+      "ultimo_sucesso": "2026-12-23T00:16:09.251659-03:00"
     },
     {
       "nome": "O Perfumo Latra",
-      "ok": false,
-      "erro": "HTTP Status 503",
-      "ultimo_sucesso": "2026-12-20T22:58:45.692985-03:00"
+      "ok": true,
+      "erro": null,
+      "ultimo_sucesso": "2026-12-23T00:16:09.251659-03:00"
     },
     {
       "nome": "The Perfume Guy",
-      "ok": false,
-      "erro": "HTTP Status 503",
-      "ultimo_sucesso": "2026-12-20T22:58:45.692985-03:00"
+      "ok": true,
+      "erro": null,
+      "ultimo_sucesso": "2026-12-23T00:16:09.251659-03:00"
     },
     {
       "nome": "Gents Scents",
       "ok": true,
       "erro": null,
-      "ultimo_sucesso": "2026-12-22T00:51:11.704747-03:00"
+      "ultimo_sucesso": "2026-12-23T00:16:09.251659-03:00"
     }
   ]
 }
