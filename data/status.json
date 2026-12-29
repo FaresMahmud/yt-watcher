@@ -1,17 +1,17 @@
 {
-  "ultima_execucao": "2026-12-27T23:46:44.986096-03:00",
-  "falhas_consecutivas_totais": 0,
+  "ultima_execucao": "2026-12-29T01:37:04.460488-03:00",
+  "falhas_consecutivas_totais": 1,
   "canais": [
     {
       "nome": "Renato P",
-      "ok": true,
-      "erro": null,
+      "ok": false,
+      "erro": "HTTP Status 503",
       "ultimo_sucesso": "2026-12-27T23:46:44.986096-03:00"
     },
     {
       "nome": "Perfumorista",
-      "ok": true,
-      "erro": null,
+      "ok": false,
+      "erro": "HTTP Status 503",
       "ultimo_sucesso": "2026-12-27T23:46:44.986096-03:00"
     },
     {
@@ -22,14 +22,14 @@
     },
     {
       "nome": "O Perfumo Latra",
-      "ok": true,
-      "erro": null,
+      "ok": false,
+      "erro": "HTTP Status 503",
       "ultimo_sucesso": "2026-12-27T23:46:44.986096-03:00"
     },
     {
       "nome": "The Perfume Guy",
-      "ok": true,
-      "erro": null,
+      "ok": false,
+      "erro": "HTTP Status 503",
       "ultimo_sucesso": "2026-12-27T23:46:44.986096-03:00"
     },
     {
