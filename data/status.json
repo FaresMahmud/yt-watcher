@@ -1,6 +1,6 @@
 {
-  "ultima_execucao": "2026-12-30T00:27:38.638550-03:00",
-  "falhas_consecutivas_totais": 2,
+  "ultima_execucao": "2026-12-31T00:38:53.838616-03:00",
+  "falhas_consecutivas_totais": 0,
   "canais": [
     {
       "nome": "Renato P",
@@ -16,15 +16,15 @@
     },
     {
       "nome": "Sate Fragrances",
-      "ok": false,
-      "erro": "HTTP Status 503",
-      "ultimo_sucesso": "2026-12-26T23:28:35.733759-03:00"
+      "ok": true,
+      "erro": null,
+      "ultimo_sucesso": "2026-12-31T00:38:53.838616-03:00"
     },
     {
       "nome": "O Perfumo Latra",
-      "ok": false,
-      "erro": "HTTP Status 503",
-      "ultimo_sucesso": "2026-12-27T23:46:44.986096-03:00"
+      "ok": true,
+      "erro": null,
+      "ultimo_sucesso": "2026-12-31T00:38:53.838616-03:00"
     },
     {
       "nome": "The Perfume Guy",
